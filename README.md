@@ -1,4 +1,5 @@
 # 💰 Controle Financeiro
+[![Testes](https://github.com/Ian-Araujo-Silva/controle-financeiro/actions/workflows/testes.yml/badge.svg)](https://github.com/Ian-Araujo-Silva/controle-financeiro/actions/workflows/testes.yml)
 
 Controle de gastos pessoal pela linha de comando, em Python, sem nenhuma dependência externa.
 
